@@ -1,1 +1,1 @@
-# Hospital-Menegment-Syatem
+# Hospital-Manegment-Syatem
